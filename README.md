@@ -1,1 +1,3 @@
 # Ticket_Raiset-using-Django
+
+Ticket Raiser is a Django-based web application that allows users to raise and manage complaints easily. Users can submit a ticket by providing details such as title, description, category, priority, and status. The system stores complaints in a database and displays them in a structured list for tracking and management. It also records the date each ticket is created and updated. This project demonstrates the use of Django models, views, templates, and database migrations. It is designed as a basic complaint management system and can be extended with features like user authentication, email notifications, and role-based access control in the future.
